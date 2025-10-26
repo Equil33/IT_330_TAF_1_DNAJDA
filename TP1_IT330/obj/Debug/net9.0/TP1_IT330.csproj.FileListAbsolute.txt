@@ -1,0 +1,14 @@
+C:\Users\fdand\Documents\SEMESTRE 3\IT 330_Conception des interfaces pour les systèmes intéractifs\TP1_IT_330\TP1_IT330\bin\Debug\net9.0\TP1_IT330.exe
+C:\Users\fdand\Documents\SEMESTRE 3\IT 330_Conception des interfaces pour les systèmes intéractifs\TP1_IT_330\TP1_IT330\bin\Debug\net9.0\TP1_IT330.deps.json
+C:\Users\fdand\Documents\SEMESTRE 3\IT 330_Conception des interfaces pour les systèmes intéractifs\TP1_IT_330\TP1_IT330\bin\Debug\net9.0\TP1_IT330.runtimeconfig.json
+C:\Users\fdand\Documents\SEMESTRE 3\IT 330_Conception des interfaces pour les systèmes intéractifs\TP1_IT_330\TP1_IT330\bin\Debug\net9.0\TP1_IT330.dll
+C:\Users\fdand\Documents\SEMESTRE 3\IT 330_Conception des interfaces pour les systèmes intéractifs\TP1_IT_330\TP1_IT330\bin\Debug\net9.0\TP1_IT330.pdb
+C:\Users\fdand\Documents\SEMESTRE 3\IT 330_Conception des interfaces pour les systèmes intéractifs\TP1_IT_330\TP1_IT330\obj\Debug\net9.0\TP1_IT330.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fdand\Documents\SEMESTRE 3\IT 330_Conception des interfaces pour les systèmes intéractifs\TP1_IT_330\TP1_IT330\obj\Debug\net9.0\TP1_IT330.AssemblyInfoInputs.cache
+C:\Users\fdand\Documents\SEMESTRE 3\IT 330_Conception des interfaces pour les systèmes intéractifs\TP1_IT_330\TP1_IT330\obj\Debug\net9.0\TP1_IT330.AssemblyInfo.cs
+C:\Users\fdand\Documents\SEMESTRE 3\IT 330_Conception des interfaces pour les systèmes intéractifs\TP1_IT_330\TP1_IT330\obj\Debug\net9.0\TP1_IT330.csproj.CoreCompileInputs.cache
+C:\Users\fdand\Documents\SEMESTRE 3\IT 330_Conception des interfaces pour les systèmes intéractifs\TP1_IT_330\TP1_IT330\obj\Debug\net9.0\TP1_IT330.dll
+C:\Users\fdand\Documents\SEMESTRE 3\IT 330_Conception des interfaces pour les systèmes intéractifs\TP1_IT_330\TP1_IT330\obj\Debug\net9.0\refint\TP1_IT330.dll
+C:\Users\fdand\Documents\SEMESTRE 3\IT 330_Conception des interfaces pour les systèmes intéractifs\TP1_IT_330\TP1_IT330\obj\Debug\net9.0\TP1_IT330.pdb
+C:\Users\fdand\Documents\SEMESTRE 3\IT 330_Conception des interfaces pour les systèmes intéractifs\TP1_IT_330\TP1_IT330\obj\Debug\net9.0\TP1_IT330.genruntimeconfig.cache
+C:\Users\fdand\Documents\SEMESTRE 3\IT 330_Conception des interfaces pour les systèmes intéractifs\TP1_IT_330\TP1_IT330\obj\Debug\net9.0\ref\TP1_IT330.dll
